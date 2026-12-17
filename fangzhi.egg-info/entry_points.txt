@@ -1,0 +1,2 @@
+[console_scripts]
+fangzhi = fangzhi:main
