@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.tanbopiao/fangzhi -->
 # 方志 fangzhi
 
 > 志乃史体。——章学诚《文史通义》。方志者，一方之全史；本项目志一项目之全貌：

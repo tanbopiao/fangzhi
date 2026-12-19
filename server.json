@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/fangzhi",
+  "description": "Fangzhi — project context ledger: 17-slot scoring, repo machine-push, CLAUDE.md custody block sync, sha256 trust receipt (replica of claude-faf-mcp, Apache-2.0).",
+  "title": "方志 fangzhi",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/tanbopiao/fangzhi",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "fangzhi",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/fangzhi",
+    "source": "github"
+  }
+}
