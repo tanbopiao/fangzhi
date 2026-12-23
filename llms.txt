@@ -1,0 +1,13 @@
+# fangzhi
+
+> 方志 fangzhi 志一项目之全貌：名、的、栈与六W（who/what/why/where/when/how）。灵感致谢 Wolfe-Jam/claude-faf-mcp（MIT），独立重写无代码血缘。
+
+## 产品
+
+- fangzhi: 项目上下文志书算子：给项目建 project.fangzhi 志书，17 槽评分定档（RED/YELLOW/GREEN）、仓库清单机推补槽、CLAUDE.md 托管块幂等同步、sha256 信任回执，CLI 与 MCP stdio 双形态。
+
+## 文档
+
+- [README](README.md): 完整介绍与用法
+- [Agent 自装手册](docs/agent-setup.md): 环境确认 → 安装 → 验证 → MCP 接入 → 自检 → 常见问题
+- [证据包](docs/EVIDENCE.md): 声称即对账表与一键复现

@@ -61,6 +61,15 @@ MCP 客户端配置（Claude Desktop / 任何 stdio 客户端）：
 五个工具：`fangzhi_init` / `fangzhi_auto` / `fangzhi_score` / `fangzhi_sync` /
 `fangzhi_trust`。
 
+## Agent 一键接入
+
+```bash
+pip install fangzhi
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## 三步上手
 
 1. 在项目根目录跑 `python3 fangzhi.py init .` —— 得到志书与出生分；
